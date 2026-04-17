@@ -5,9 +5,9 @@ Runs the 4-agent pipeline:
   [Analyst ∥ Market] → Writer → Critic (revision loop) → final report
 
 Usage:
-    python main.py data/BLYTHB1_20260126.csv
-    python main.py data/BLYTHB1_20260126.csv --output output/report.md --quiet
-    python main.py data/BLYTHB1_20260126.csv --max-revisions 0   # disable revision loop
+    python main.py data/sample_data.csv
+    python main.py data/sample_data.csv --output output/report.md --quiet
+    python main.py data/sample_data.csv --max-revisions 0   # disable revision loop
 
 The agent prints a live trace per agent and writes the final Markdown report to output/.
 """

@@ -25,6 +25,7 @@ output/*.json
 # Data files — may contain sensitive operational data; share explicitly
 data/*.csv
 data/*.parquet
+!data/sample_data.csv
 
 # macOS
 .DS_Store
