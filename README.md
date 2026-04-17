@@ -32,7 +32,7 @@ cp .env.example .env
 # Edit .env → set OPENROUTER_API_KEY and MODEL
 
 # 3. Run
-python main.py data/BLYTHB1_20260126.csv
+python main.py data/sample_data.csv
 ```
 
 > **Local LLM?** Set `provider: ollama` in `config.yaml` and run `ollama pull gemma4:e4b-it-q4_K_M` first.
@@ -282,7 +282,7 @@ ollama:
 Or override via environment variable for a single run:
 
 ```bash
-LLM_PROVIDER=ollama python main.py data/BLYTHB1_20260126.csv
+LLM_PROVIDER=ollama python main.py data/sample_data.csv
 ```
 
 ---
